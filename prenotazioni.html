@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prenotazioni - Pizzeria OthocaExpress</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🍕 OthocaExpress</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="prenotazioni.html" class="active">Prenotazioni</a></li>
+                        <li><a href="contatti.html">Contatti</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Prenota un Tavolo</h2>
+            <p style="text-align: center; margin-bottom: 2rem; font-size: 1.1rem;">
+                Compila il modulo qui sotto per prenotare il tuo tavolo. Ti contatteremo per confermare la disponibilità.
+            </p>
+            
+            <div class="form-container">
+                <form id="prenotazioneForm">
+                    <div class="form-group">
+                        <label for="nome">Nome e Cognome *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Mario Rossi">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="mario.rossi@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefono">Telefono *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="+39 123 4567890">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="data">Data *</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="ora">Ora *</label>
+                        <select id="ora" name="ora" required>
+                            <option value="">Seleziona un orario...</option>
+                            <option value="12:00">12:00</option>
+                            <option value="12:30">12:30</option>
+                            <option value="13:00">13:00</option>
+                            <option value="13:30">13:30</option>
+                            <option value="14:00">14:00</option>
+                            <option value="14:30">14:30</option>
+                            <option value="19:00">19:00</option>
+                            <option value="19:30">19:30</option>
+                            <option value="20:00">20:00</option>
+                            <option value="20:30">20:30</option>
+                            <option value="21:00">21:00</option>
+                            <option value="21:30">21:30</option>
+                            <option value="22:00">22:00</option>
+                            <option value="22:30">22:30</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="persone">Numero di Persone *</label>
+                        <select id="persone" name="persone" required>
+                            <option value="">Seleziona...</option>
+                            <option value="1">1 persona</option>
+                            <option value="2">2 persone</option>
+                            <option value="3">3 persone</option>
+                            <option value="4">4 persone</option>
+                            <option value="5">5 persone</option>
+                            <option value="6">6 persone</option>
+                            <option value="7+">7+ persone (gruppi)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="note">Note Aggiuntive</label>
+                        <textarea id="note" name="note" rows="4" placeholder="Allergie, intolleranze alimentari, richieste speciali, occasioni particolari..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Conferma Prenotazione</button>
+                </form>
+            </div>
+
+            <div style="max-width: 600px; margin: 3rem auto; padding: 2rem; background-color: #fff3cd; border-left: 4px solid #ffd700; border-radius: 8px;">
+                <h3 style="color: #c41e3a; margin-bottom: 1rem;">📋 Informazioni Utili</h3>
+                <ul style="list-style-position: inside; line-height: 2;">
+                    <li>Le prenotazioni sono confermate solo dopo nostra chiamata</li>
+                    <li>Manteniamo il tavolo per 15 minuti dall'orario prenotato</li>
+                    <li>Per gruppi oltre 6 persone, contattaci telefonicamente</li>
+                    <li>Chiuso il martedì</li>
+                    <li>Accettiamo prenotazioni fino a 2 settimane in anticipo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Pizzeria OthocaExpress. Tutti i diritti riservati.</p>
+            <p>P.IVA: 12345678901 | Seguici su Facebook, Instagram e TripAdvisor</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('prenotazioneForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const data = document.getElementById('data').value;
+            const ora = document.getElementById('ora').value;
+            const persone = document.getElementById('persone').value;
+            
+            alert(`Grazie ${nome}!\n\nLa tua richiesta di prenotazione per ${persone} persona/e il ${data} alle ${ora} è stata ricevuta.\n\nRiceverai una conferma via email a breve.`);
+            
+            this.reset();
+        });
+
+        const oggi = new Date().toISOString().split('T')[0];
+        document.getElementById('data').setAttribute('min', oggi);
+    </script>
+</body>
+</html>

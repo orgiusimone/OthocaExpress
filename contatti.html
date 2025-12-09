@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti - Pizzeria Bella Napoli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🍕OthocaExpress</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="prenotazioni.html">Prenotazioni</a></li>
+                        <li><a href="contatti.html" class="active">Contatti</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Contattaci</h2>
+            <p style="text-align: center; margin-bottom: 3rem; font-size: 1.1rem;">
+                Siamo qui per te! Contattaci per informazioni, prenotazioni o semplicemente per dirci ciao.
+            </p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <h3>Indirizzo</h3>
+                        <p>Via Roma 123, 00100 Roma (RM)</p>
+                        <p style="margin-top: 0.5rem; color: #666;">Zona centro, facilmente raggiungibile con metro A - fermata Spagna</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <h3>Telefono</h3>
+                        <p><a href="tel:+390612345678" style="color: #c41e3a; text-decoration: none;">+39 06 1234567</a></p>
+                        <p style="margin-top: 0.5rem; color: #666;">Disponibile tutti i giorni dalle 11:00 alle 23:00 (chiuso martedì)</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@bellanapoli.it" style="color: #c41e3a; text-decoration: none;">info@bellanapoli.it</a></p>
+                        <p style="margin-top: 0.5rem; color: #666;">Ti risponderemo entro 24 ore</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">🕒</span>
+                    <div>
+                        <h3>Orari di Apertura</h3>
+                        <p><strong>Lunedì - Domenica:</strong></p>
+                        <p>12:00 - 15:00 (pranzo)</p>
+                        <p>19:00 - 23:00 (cena)</p>
+                        <p style="margin-top: 0.5rem;"><strong>Martedì:</strong> Chiuso (riposo settimanale)</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">🚗</span>
+                    <div>
+                        <h3>Parcheggio</h3>
+                        <p>Parcheggio convenzionato a 50 metri</p>
+                        <p style="margin-top: 0.5rem; color: #666;">Presenta lo scontrino per ottenere la tariffa agevolata</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">♿</span>
+                    <div>
+                        <h3>Accessibilità</h3>
+                        <p>Locale completamente accessibile con rampa d'ingresso</p>
+                        <p style="margin-top: 0.5rem; color: #666;">Bagni attrezzati per persone con disabilità</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 4rem;">
+                <h3 style="text-align: center; color: #c41e3a; font-size: 2rem; margin-bottom: 2rem;">Seguici sui Social</h3>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                    <a href="#" style="text-decoration: none; color: #333; font-size: 3rem; transition: transform 0.3s;" title="Facebook">📘</a>
+                    <a href="#" style="text-decoration: none; color: #333; font-size: 3rem; transition: transform 0.3s;" title="Instagram">📷</a>
+                    <a href="#" style="text-decoration: none; color: #333; font-size: 3rem; transition: transform 0.3s;" title="TripAdvisor">🦉</a>
+                    <a href="#" style="text-decoration: none; color: #333; font-size: 3rem; transition: transform 0.3s;" title="WhatsApp">💬</a>
+                </div>
+            </div>
+
+            <div class="form-container" style="margin-top: 4rem;">
+                <h3 style="color: #c41e3a; text-align: center; margin-bottom: 2rem; font-size: 1.8rem;">Inviaci un Messaggio</h3>
+                <form id="contattoForm">
+                    <div class="form-group">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="oggetto">Oggetto *</label>
+                        <select id="oggetto" name="oggetto" required>
+                            <option value="">Seleziona...</option>
+                            <option value="info">Richiesta informazioni</option>
+                            <option value="prenotazione">Prenotazione</option>
+                            <option value="evento">Organizzazione evento</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="altro">Altro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="messaggio">Messaggio *</label>
+                        <textarea id="messaggio" name="messaggio" rows="6" required placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Invia Messaggio</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Pizzeria OthocaExpress. Tutti i diritti riservati.</p>
+            <p>P.IVA: 12345678901 | Seguici su Facebook, Instagram e TripAdvisor</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contattoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const oggetto = document.getElementById('oggetto').options[document.getElementById('oggetto').selectedIndex].text;
+            
+            alert(`Grazie ${nome}!\n\nIl tuo messaggio riguardo "${oggetto}" è stato inviato con successo.\n\nTi risponderemo al più presto all'indirizzo email indicato.`);
+            
+            this.reset();
+        });
+    </script>
+</body>
+</html>
